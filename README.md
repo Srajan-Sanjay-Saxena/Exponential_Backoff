@@ -18,7 +18,7 @@ import (
 	"fmt"
 	"time"
 
-	"backoff/backoff"
+	"github.com/Srajan-Sanjay-Saxena/Exponential_Backoff/backoff"
 )
 
 func main() {
